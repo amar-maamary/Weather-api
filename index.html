@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Weather App</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <div class="card">
+        <!-- Search part -->
+        <section class="search">
+            <!-- Search box -->
+            <input type="text" class="search-bar" placeholder="Search">
+            <i class="bi bi-search" type="button"></i>
+        </section>
+
+        <!-- Important Information -->
+        <section class="weather loading">
+            <!-- Title -->
+            <h2 class="city">Weather in Lebanon</h2>
+            <!-- Temperature -->
+            <h1 id="temp">32.10°C</h1>
+            <!-- Clouds -->
+            <div class="flex">
+                <img class="icon" alt="" src="https://openweathermap.org/img/wn/04n.png"/>
+                <div class="description">Cloudy</div>
+            </div>
+            <!-- Humidity -->
+            <div class="humidity">Humidity: 50%</div>
+            <!-- Wind -->
+            <div class="wind">Wind Speed: 1 km/h</div>
+        </section>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

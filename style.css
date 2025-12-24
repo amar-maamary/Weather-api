@@ -1,0 +1,19 @@
+body{
+    background-image: url(https://content.api.news/v3/images/bin/e52c284ba695868783b4867883ea72a1);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+.card{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(247, 247, 233,0.5);
+    padding: 20px;
+    box-shadow:0 0 8px 0.25rem rgb(247, 247, 233,0.5) !important;
+    border: none!important;
+}
+.search-bar{
+    background-color: rgb(247, 247, 233);
+    border-radius: 0.25rem;
+}
